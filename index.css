@@ -1,0 +1,79 @@
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    margin: 0;
+    font-family: Arial;
+     border: 1px solid rgb(43, 41, 41);
+    padding: 10px;
+    padding-bottom: 500px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 100px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+header { 
+    font-size: larger;
+    margin: 5px;
+    background-color: #1E3A8A;
+    color: white;
+    padding: 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    margin: 5px;
+    padding: 10px;
+    text-decoration: none;
+    background-color: #1E3A8A;
+    color:white;
+}
+
+nav a:hover {
+    background-color: rgb(128, 128, 123);
+    border-radius: 5px;
+}
+
+.products {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.cards {
+    background-color:#EEF6FF;
+    margin-top: 10px;
+  flex-direction: column;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.cards img {
+    width: 180px;
+    height: 180px;
+}
+
+button {
+    background: color #1d4ed8;;
+    padding: 8px 90px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:skyblue;
+    color: black;
+    transition: 0.3s;
+}
